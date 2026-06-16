@@ -1,0 +1,17 @@
+# Python 运行缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 训练数据与运行产物
+*.jsonl
+checkpoints*/
+logs*/
+
+# 无效图片占位
+imgs/img1.png
+
+# 本地环境
+.venv/
+.env
+.DS_Store

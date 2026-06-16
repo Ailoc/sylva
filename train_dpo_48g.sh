@@ -1,0 +1,16 @@
+python train_dpo.py \
+  --data-path dpo.jsonl \
+  --sft-model-path checkpoints_sft/best_checkpoint.pt \
+  --epochs 1 \
+  --max-seq-len 1024 \
+  --batch-size 4 \
+  --grad-accum-steps 4 \
+  --precision bf16 \
+  --lr 4e-8 \
+  --min-lr 4e-9 \
+  --beta 0.15 \
+  --num-workers 8 \
+  --val-batches 300 \
+  --log-interval 20 \
+  --checkpoint-dir checkpoints_dpo \
+  --log-dir logs_dpo

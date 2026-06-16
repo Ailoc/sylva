@@ -1,0 +1,15 @@
+python train_sft.py \
+  --data-path sft_t2t_mini.jsonl \
+  --pretrained-model-path checkpoints_sylva/best_checkpoint.pt \
+  --epochs 2 \
+  --max-seq-len 768 \
+  --batch-size 16 \
+  --grad-accum-steps 8 \
+  --precision bf16 \
+  --lr 2e-5 \
+  --min-lr 2e-6 \
+  --num-workers 8 \
+  --val-batches 300 \
+  --log-interval 20 \
+  --checkpoint-dir checkpoints_sft \
+  --log-dir logs_sft

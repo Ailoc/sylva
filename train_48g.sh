@@ -1,0 +1,16 @@
+python trainer.py \
+  --data-path pretrain_t2t_mini.jsonl \
+  --epochs 5 \
+  --layers 12 \
+  --hidden-size 768 \
+  --heads 16 \
+  --kv-heads 4 \
+  --max-seq-len 512 \
+  --batch-size 64 \
+  --grad-accum-steps 4 \
+  --precision bf16 \
+  --lr 3e-4 \
+  --min-lr 3e-5 \
+  --num-workers 8 \
+  --val-batches 300 \
+  --log-interval 25
